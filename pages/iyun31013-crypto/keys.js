@@ -1,1 +1,1 @@
-const TMDB_KEY = "여기에_본인의_TMDB_API_키";
+const TMDB_KEY = "fc8ef90258d317b893066e111f65e5ab";
