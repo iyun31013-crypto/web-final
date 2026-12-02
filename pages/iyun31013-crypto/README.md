@@ -13,7 +13,7 @@
 | 보드 | index.html, board.js, board.css | |
 | 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css | |
 | 상세 | detail.html, detail.js, detail.css | |
-| 플러스원 | pages/sso1126/ | |
+| 플러스원 | pages/iyun31013-crypto/ | |
 
 ## 사용 API
 | API | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 쓰는 페이지 |
