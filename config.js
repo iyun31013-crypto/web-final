@@ -16,7 +16,7 @@ const CONFIG = {
     { id: "nan041768-ui", name: "Movie Board" }, 
     { id: "hagg0707", name: "영화 플러스원" }, 
     { id: "chob334-cpu", name: "자리요" }, 
-    { id: "", name: "" }, 
+    { id: "hywoo325", name: "대전탐방" }, 
 
   ]
 };
