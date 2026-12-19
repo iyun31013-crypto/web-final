@@ -8,7 +8,7 @@ const CONFIG = {
     { id: "kimkisongasd7-droid", name: "애니북 아카이브" },
     { id: "sso1126", name: "ANIMOTION" },
     { id: "junwoo7420-tech", name: "영화관" }, 
-    { id: "hag0707", name: "영화 플러스원" },
+    { id: "hagg0707", name: "영화 플러스원" },
     { id: "tpjgmjwgddp-dot", name: "하루 영양" }, 
     { id: "2651017", name: "영화 OST·테마곡 아카이브" }, 
     { id: "jungshyeok", name: "시네필의 영화 한 편" }, 
