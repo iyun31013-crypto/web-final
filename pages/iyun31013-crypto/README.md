@@ -47,6 +47,7 @@
 |nan041768-ui |https://nan041768-ui.github.io/web-final/pages/nan041768-ui/ |
 |030-4aud | https://030-4aud.github.io/web-final/pages/030-4aud/|
 | yodihtini |https://yodihtini.github.io/web-final/pages/yodihtini/|
+| chob334-cpu|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
 
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
@@ -62,9 +63,10 @@
 |nan041768-ui|웹개발기초 전시관 |https://nan041768-ui.github.io/web-final/pages/nan041768-ui/ |
 |030-4aud|영화 플러스원 | https://030-4aud.github.io/web-final/pages/030-4aud/|
 | yodihtini |만화방 |https://yodihtini.github.io/web-final/pages/yodihtini/|
+| chob334-cpu|자리요|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
 
 
-| | | -
+| | |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
