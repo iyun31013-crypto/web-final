@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>무비 푸드 레시피</title>
+
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header id="site-header"></header>
+
+  <main>
+
+    <h1>무비 푸드 레시피</h1>
+
+    
+    <div class="search-box">
+
+      <input
+        type="search"
+        id="q"
+        placeholder="예: 김치찌개, 제육볶음, 파스타"
+        autocomplete="off"
+      >
+
+      <button id="searchBtn">레시피 검색</button>
+
+    </div>
+  
+    <section id="result" class="result"></section>
+
+  </main>
+
+  <footer id="site-footer">
+    <p>자료 출처: 조리식품의 레시피 DB(식약처)</p>
+  </footer>
+
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
