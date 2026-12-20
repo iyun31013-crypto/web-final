@@ -17,6 +17,7 @@ const CONFIG = {
     { id: "hagg0707", name: "영화 플러스원" }, 
     { id: "chob334-cpu", name: "자리요" }, 
     { id: "hywoo325", name: "대전탐방" }, 
+    { id: "yoooooong05", name: "영화 플러스원" }, 
 
   ]
 };
