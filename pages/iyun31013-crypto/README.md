@@ -48,6 +48,7 @@
 |030-4aud | https://030-4aud.github.io/web-final/pages/030-4aud/|
 | yodihtini |https://yodihtini.github.io/web-final/pages/yodihtini/|
 | chob334-cpu|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
+| yoooooong05|https://yoooooong05.github.io/web-final/ |
 
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
@@ -64,6 +65,7 @@
 |030-4aud|영화 플러스원 | https://030-4aud.github.io/web-final/pages/030-4aud/|
 | yodihtini |만화방 |https://yodihtini.github.io/web-final/pages/yodihtini/|
 | chob334-cpu|자리요|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
+| yoooooong05|영화 플러스원|https://yoooooong05.github.io/web-final/ |
 
 
 | | |
