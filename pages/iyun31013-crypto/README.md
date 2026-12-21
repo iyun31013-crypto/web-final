@@ -1,7 +1,7 @@
 # 사이트 이름
 <!-- TODO README: 맨 위 제목(사이트 이름), 아래 목록과 표를 내 사이트에 맞게 채우기 -->
-- 한 줄 소개 : 박스오피스와 영화를 좋아하는 사람들을 위한 소개
-- 만든 사람 : 이윤(iyun31013-crypto)
+- 한 줄 소개 : 영화의 수상받은 상들을 알고 싶을 때 손쉽게 검색하는 웹사이트
+- 만든 사람 : iyun31013-crypto
 - 사이트 주소 : https://iyun31013-crypto.github.io/web-final/
 - 저장소 주소 : https://github.com/iyun31013-crypto/web-final
 - Velog 글 : https://velog.io/@leey2651051/posts
@@ -39,15 +39,20 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-|hagg0707 |https://hagg0707.github.io/web-final/pages/hagg0707/index.html |
+|sso1126 |https://sso1126.github.io/web-final/pages/sso1126/ |
+|kimkisongasd7-droid|https://kimkisongasd7-droid.github.io/web-final/pages/kimkisongasd7-droid/ |
 |junwoo7420-tech |https://junwoo7420-tech.github.io/web-final/pages/junwoo7420/index.html |
-| kimkisongasd7-droid|https://kimkisongasd7-droid.github.io/web-final/pages/kimkisongasd7-droid/ |
+|hagg0707 |https://hagg0707.github.io/web-final/pages/hagg0707/index.html |
 |tpjgmjwgddp-dot |https://tpjgmjwgddp-dot.github.io/web-final/pages/tpjgmjwgddp-dot/ |
-| 2651017|https://2651017.github.io/web-final/pages/2651017/|
+|2651017|https://2651017.github.io/web-final/pages/2651017/|
+|yodihtini |https://yodihtini.github.io/web-final/pages/yodihtini/|
 |nan041768-ui |https://nan041768-ui.github.io/web-final/pages/nan041768-ui/ |
 |030-4aud | https://030-4aud.github.io/web-final/pages/030-4aud/|
-| yodihtini |https://yodihtini.github.io/web-final/pages/yodihtini/|
 | chob334-cpu|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
+|binbin-ai |https://binbin-ai.github.io/web-final/pages/binbin-ai/index.html |
+|jsaen1904 | https://jsaen1904.github.io/web-final/plan/pages/jsaen1904/|
+|jungshyeok | https://jungshyeok.github.io/web-final/pages/jungshyeok/index.html|
+|kimss07 |https://kimss07.github.io/web-final/pages/kimss07/ |
 | yoooooong05|https://yoooooong05.github.io/web-final/ |
 
 
@@ -66,9 +71,12 @@
 | yodihtini |만화방 |https://yodihtini.github.io/web-final/pages/yodihtini/|
 | chob334-cpu|자리요|https://chob334-cpu.github.io/web-final/pages/chob334-cpu/ |
 | yoooooong05|영화 플러스원|https://yoooooong05.github.io/web-final/ |
+|binbin-ai|개봉일에 어떤 사건이? |https://binbin-ai.github.io/web-final/pages/binbin-ai/index.html |
+|jsaen1904|영화와 무비 푸드 | https://jsaen1904.github.io/web-final/plan/pages/jsaen1904/|
+|jungshyeok|시네필의 영화 한 편 | https://jungshyeok.github.io/web-final/pages/jungshyeok/index.html|
+|kimss07|영화 플러스원 |https://kimss07.github.io/web-final/pages/kimss07/ |
 
 
-| | |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
