@@ -142,3 +142,108 @@ main {
         gap: 7px;
     }
 }
+
+/* ===== 리뷰 의견 반영: 검색 안내 및 수상 정보 ===== */
+
+/* 검색 안내 메시지 */
+.message {
+    grid-column: 1 / -1;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px 18px;
+    margin: 10px auto;
+    border: 1px solid #e3e6ea;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #68717d;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.message.empty {
+    background: #f8fafb;
+    color: #65717d;
+}
+
+.message.error {
+    border-color: #e7c5c1;
+    background: #fffafa;
+    color: #a33e35;
+}
+
+/* 수상 정보 카드 */
+.award-card {
+    padding: 22px;
+    margin-bottom: 15px;
+    border: 1px solid #e3e6ea;
+    border-left: 4px solid #d5ad43;
+    border-radius: 10px;
+    background: #ffffff;
+    text-align: left;
+}
+
+.award-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.award-header h3 {
+    margin: 0;
+    color: #28313d;
+    font-size: 1.08rem;
+}
+
+.award-year {
+    padding: 5px 11px;
+    border-radius: 20px;
+    background: #f0f4f5;
+    color: #4d7f87;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.award-detail {
+    padding-top: 15px;
+}
+
+.award-detail strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #3c4652;
+    font-size: 0.92rem;
+}
+
+.award-detail ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.award-detail li {
+    padding: 7px 12px;
+    border: 1px solid #e5e9ec;
+    border-radius: 6px;
+    background: #f8fafb;
+    color: #596573;
+    font-size: 0.87rem;
+}
+
+@media (max-width: 500px) {
+    .award-card {
+        padding: 16px;
+    }
+
+    .award-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
