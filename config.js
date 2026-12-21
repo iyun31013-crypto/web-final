@@ -7,17 +7,19 @@ const CONFIG = {
   PAGES: [             // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     { id: "kimkisongasd7-droid", name: "애니북 아카이브" },
     { id: "sso1126", name: "ANIMOTION" },
+    { id: "hagg0707", name: "영화 플러스원" }, 
     { id: "junwoo7420-tech", name: "영화관" }, 
     { id: "tpjgmjwgddp-dot", name: "하루 영양" }, 
     { id: "2651017", name: "영화 OST·테마곡 아카이브" }, 
-    { id: "jungshyeok", name: "시네필의 영화 한 편" }, 
     { id: "yodihtini", name: "만화방" }, 
-    { id: " 030-4aud", name: "영화 플러스원" }, 
     { id: "nan041768-ui", name: "Movie Board" }, 
-    { id: "hagg0707", name: "영화 플러스원" }, 
-    { id: "chob334-cpu", name: "자리요" }, 
+    { id: "030-4aud", name: "영화 플러스원" }, 
     { id: "hywoo325", name: "대전탐방" }, 
-    { id: "yoooooong05", name: "영화 플러스원" }, 
-
+    { id: "chob334-cpu", name: "자리요" }, 
+    { id: "binbin-ai", name: "개봉일에 어떤 사건이?" }, 
+    { id: "jsaen1904", name: "영화와 무비 푸드" }, 
+    { id: "kimss07", name: "영화 플러스원" }, 
+    { id: "jungshyeok", name: "시네필의 영화 한 편" }, 
+    { id: "yoooooong05", name: "영화 플러스원" }
   ]
 };
